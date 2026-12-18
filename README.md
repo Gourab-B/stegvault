@@ -38,19 +38,15 @@
 
 ## How to Use
 
-Open `https://stegvault-eight.vercel.app/` in your browser.
+Open `https://stegvault-eight.vercel.app` in your browser.
 
-### Development Mode
-Run the backend and Vite dev server (with `/api` proxy) in two terminals:
-```bash
-npm run dev
-npm run dev:client
-```
+### Encrypt
+Upload any picture and text and enter password. 
+Download encrypted `PNG` file
 
-### Run Tests
-```bash
-npm test
-```
+### Decrypt
+Upload encrypted `PNG` file along with the passkey.
+Download or view the hidden text
 
 ### Sharing Stego Images Safely
 > **Important:** Always send the generated stego PNG as an uncompressed **File / Document**. Messaging and social platforms (such as WhatsApp standard photo mode, Discord, or X/Twitter) re-compress uploaded images and will destroy the hidden LSB data.
