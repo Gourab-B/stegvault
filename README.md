@@ -38,21 +38,7 @@
 
 ## How to Use
 
-### Prerequisites
-- **Node.js** v20+ (tested on v24)
-
-### Setup & Run
-```bash
-# 1. Install dependencies
-npm install
-
-# 2. Build the React + Vite frontend
-npm run build
-
-# 3. Start the Express server
-npm start
-```
-Open `http://localhost:3000` in your browser.
+Open `https://stegvault-eight.vercel.app/` in your browser.
 
 ### Development Mode
 Run the backend and Vite dev server (with `/api` proxy) in two terminals:
