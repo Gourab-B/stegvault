@@ -1,0 +1,36 @@
+{
+  "name": "stegvault",
+  "version": "1.0.0",
+  "description": "Encrypted text-in-image steganography web application (AES-256-GCM + PBKDF2 + LSB PNG)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "steganography",
+    "encryption",
+    "aes-256-gcm",
+    "lsb",
+    "png"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "express": "^5.2.1",
+    "motion": "^15.0.3",
+    "multer": "^2.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}
